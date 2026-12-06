@@ -1,3 +1,5 @@
+import './nav.js';
+
 const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 const chapters = [...document.querySelectorAll('[data-chapter]')];
 
@@ -6,8 +8,6 @@ const header = document.querySelector('[data-header]');
 const onScroll = () => header.toggleAttribute('data-scrolled', window.scrollY > 8);
 onScroll();
 window.addEventListener('scroll', onScroll, { passive: true });
-
-document.querySelectorAll('[data-year]').forEach((el) => { el.textContent = new Date().getFullYear(); });
 
 initRail(document.querySelector('[data-rail]'));
 initCounts();
