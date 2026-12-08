@@ -1,4 +1,8 @@
-// Shared by every page: the Services menu in the header and the footer year.
+// Shared by every page: the Services menu in the header, the footer year, and the lead source
+// (landing page and any utm_*/gclid values) that the quote form sends with each request.
+import { captureLeadSource } from './quote-form.js';
+
+captureLeadSource();
 const menus = [...document.querySelectorAll('[data-menu]')];
 
 document.addEventListener('click', (e) => {
