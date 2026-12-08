@@ -3,7 +3,7 @@
 The only claims marketing copy, ads, outreach and pages may make. Everything here is already public on californiadrones.io. If a claim isn't here, ask the owner before using it.
 
 - Name: California Drones. Site: https://californiadrones.io
-- Based in Los Angeles, California. Serves all of California; travels nationwide on request.
+- Based in Los Angeles, California. Serves Los Angeles and all of Southern California (the site leads with this since Dec 2026); travels nationwide on request.
 - Phone: (805) 746-9775. Email: hello@californiadrones.io
 - FAA Part 107 certified. Fully insured (liability coverage on every flight). 8+ years of commercial flying.
 - 2,145 cell towers inspected, on sites for AT&T, T-Mobile and Verizon.
