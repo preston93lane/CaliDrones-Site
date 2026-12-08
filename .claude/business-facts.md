@@ -16,7 +16,7 @@ The only claims marketing copy, ads, outreach and pages may make. Everything her
   - 3D models and photogrammetry: textured 3D models, orthomosaic maps, point clouds, measurements and volumes.
   - Real estate photo and video: edited aerial stills, listing and walkthrough video, twilight shoots, vertical cuts for social.
   - Cinematic aerial and FPV: 4K stabilized aerials, FPV fly-throughs, color-graded footage, edited reels on request.
-- Spray drone pilot work (added Dec 2026): holds a California DPR pest control aircraft pilot certificate for unmanned aircraft (level, apprentice or journeyman, not yet confirmed) and FAA Part 107. Does NOT hold an FAA Part 137 certificate or a California pest control business license, so California Drones never offers or advertises pesticide application to growers. It offers pilot services only, to licensed pest control businesses that hold a Part 137 certificate (page: /spray-drone-pilot/).
+- Spray drone pilot work (added Dec 2026): holds a California DPR pest control aircraft pilot certificate for unmanned aircraft at the apprentice level (unmanned category; per DPR's public list, Dec 2026), so pesticide jobs are flown under a journeyman pilot's supervision and FAA Part 107. Does NOT hold an FAA Part 137 certificate or a California pest control business license, so California Drones never offers or advertises pesticide application to growers. It offers pilot services only, to licensed pest control businesses that hold a Part 137 certificate (page: /spray-drone-pilot/).
 - Pricing: quoted per project. No published prices unless the owner adds them here.
 
 ## Brand
