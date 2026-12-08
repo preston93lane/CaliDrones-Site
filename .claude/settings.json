@@ -1,0 +1,26 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__Google_Drive",
+      "mcp__Google_Sheets",
+      "mcp__Zoho_Mail",
+      "mcp__Claude_Docs",
+      "WebSearch",
+      "WebFetch"
+    ]
+  },
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "mcp__Zoho_Mail__ZohoMCP_executeTool",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "jq -r '.tool_input.body.tool_name // \"\"' | grep -qi 'send' && echo '{\"hookSpecificOutput\":{\"hookEventName\":\"PreToolUse\",\"permissionDecision\":\"ask\",\"permissionDecisionReason\":\"Sending email always needs the owner OK\"}}' || true",
+            "statusMessage": "Checking Zoho action"
+          }
+        ]
+      }
+    ]
+  }
+}
