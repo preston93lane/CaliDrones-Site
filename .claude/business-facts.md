@@ -5,6 +5,7 @@ The only claims marketing copy, ads, outreach and pages may make. Everything her
 - Name: California Drones. Site: https://californiadrones.io
 - Based in Los Angeles, California. Serves Los Angeles and all of Southern California (the site leads with this since Dec 2026); travels nationwide on request.
 - Phone: (805) 746-9775. Email: hello@californiadrones.io
+- Mailing address (for CAN-SPAM footers, invoices and licensing forms): PO Box 34463, Los Angeles, CA 90034-9998. Never use the owner's home address.
 - FAA Part 107 certified. Fully insured (liability coverage on every flight). 8+ years of commercial flying.
 - 2,145 cell towers inspected, on sites for AT&T, T-Mobile and Verizon.
 - Projects in 26 states and territories, including Puerto Rico and the U.S. Virgin Islands.
@@ -23,7 +24,7 @@ The only claims marketing copy, ads, outreach and pages may make. Everything her
 Voice, tagline, colors, type and logo files: `brand/BRAND.md` (tokens in `brand/tokens.css`). All copy, pages, ads and outreach follow its voice rules.
 
 ## Not yet available (ask the owner)
-- Testimonials and reviews, portfolio media, package prices, insurance limits, mailing address for CAN-SPAM footers.
+- Testimonials and reviews, portfolio media, package prices, insurance limits.
 
 ## Privacy rule
 The GitHub repo is public and the whole repo deploys as the website, except paths in `.assetsignore`. Never commit prospect lists, contact details, prices, budgets or ad strategy. Keep them in the owner's private Google Drive folder "California Drones Growth", or in the session scratchpad.
